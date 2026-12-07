@@ -1,0 +1,20 @@
+{
+  "name": "mock_ssh_server",
+  "package": "mock-ssh-server",
+  "version": "1.0.0",
+  "title": "مكتبة mock_ssh_server — مكتبة mockssh للغة APL للغة APL",
+  "description": "مكتبة mockssh للغة APL. كلمات عربية للغة APL تلف حزمة mockssh.",
+  "entry": "mock_ssh_server_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mock-ssh-server"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mock_ssh_server"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mock_ssh_server"
+}
